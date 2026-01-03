@@ -1,0 +1,92 @@
+### Test Login dengan Seeded Accounts
+### Base URL
+@baseUrl = http://127.0.0.1:8000/api
+@token = YOUR_TOKEN_HERE
+
+###
+
+### 1. Login sebagai Admin
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "password123"
+}
+
+###
+
+### 2. Login sebagai John Doe
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "john@example.com",
+  "password": "password123"
+}
+
+###
+
+### 3. Login sebagai Jane Smith
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "jane@example.com",
+  "password": "password123"
+}
+
+###
+
+### 4. Login sebagai Bob Johnson
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "bob@example.com",
+  "password": "password123"
+}
+
+###
+
+### 5. Login sebagai Alice Williams
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "alice@example.com",
+  "password": "password123"
+}
+
+###
+
+### 6. Login sebagai Test User
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+###
+
+### 7. Get Profile (Setelah Login)
+GET {{baseUrl}}/auth/profile
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###
+
+### 8. Logout
+POST {{baseUrl}}/auth/logout
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###

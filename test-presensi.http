@@ -1,0 +1,22 @@
+### Presensi API Testing
+### Base URL
+@baseUrl = http://localhost:8000/api
+@token = YOUR_ACCESS_TOKEN_HERE
+
+### 1. Presensi Masuk (Clock In)
+POST {{baseUrl}}/presensi/masuk
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+### 2. Presensi Pulang (Clock Out)
+POST {{baseUrl}}/presensi/pulang
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+### 3. Get Today's Presensi
+GET {{baseUrl}}/presensi/today
+Authorization: Bearer {{token}}
+
+### 4. Get Presensi History
+GET {{baseUrl}}/presensi/history
+Authorization: Bearer {{token}}
